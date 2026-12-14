@@ -28,7 +28,7 @@ dependencies = [
     "typer>=0.29.0",
     "rich>=15.0.0",
     "pydantic>=2.13.5",
-    "mojentic>=3.0.0",
+    "mojentic>=4.0,<5",
     # PySide6 is large; include as optional dependency group "gui" below to keep base install light.
 ]
 
